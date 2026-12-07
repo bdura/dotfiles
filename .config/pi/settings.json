@@ -1,8 +1,8 @@
 {
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.7.0",
   "theme": "dark",
-  "defaultProvider": "mistral",
-  "defaultModel": "mistral-large-4",
+  "defaultProvider": "azure-foundry",
+  "defaultModel": "mistral-large-4-latest",
   "defaultThinkingLevel": "medium",
   "skills": [
     "~/.config/agents/skills/"
@@ -15,7 +15,8 @@
     "mistral/mistral-small-latest",
     "mistral/mistral-large-4",
     "ollama/qwen3:8b",
-    "ollama/ministral-3:8b"
+    "ollama/ministral-3:8b",
+    "azure-foundry/mistral-large-4"
   ],
   "packages": [
     "npm:@juicesharp/rpiv-ask-user-question",
