@@ -7,6 +7,8 @@
 # Markdown files
 README\.md
 
+\.agent-workspace
+
 # Linters
 \.stylua\.toml
 
