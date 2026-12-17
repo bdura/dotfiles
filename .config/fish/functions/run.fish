@@ -1,4 +1,4 @@
-function run -d "Build with nom, then nix run (defaults to nixpkgs)"
+function run -d "nix run, with rom when available (defaults to nixpkgs)"
     # Usage: run [installable] [args...]
     #   run hello            -> nixpkgs#hello
     #   run .                -> default package of the local flake
@@ -13,7 +13,9 @@ function run -d "Build with nom, then nix run (defaults to nixpkgs)"
 
     set ref (__nix_ref $ref)
 
-    __nix_build $ref; or return
-
-    nix run $ref -- $argv
+    if command -q rom
+        rom run $ref -- $argv
+    else
+        nix run $ref -- $argv
+    end
 end

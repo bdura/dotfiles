@@ -1,4 +1,4 @@
-function shell -d "Build with nom, then open a nix shell (defaults to nixpkgs)"
+function shell -d "Build with rom, then open a nix shell (defaults to nixpkgs)"
     # Usage: shell [installable...] [-- command args...]
     #   shell ripgrep fd          -> nixpkgs#ripgrep nixpkgs#fd
     #   shell .#foo               -> local flake attribute
