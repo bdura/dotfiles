@@ -1,11 +1,11 @@
 [user]
     name = Basile Dura
-    email = basile@bdura.me
+    email = git.untagged@mail.bdura.me
     signingkey = ~/.ssh/signing.pub
 [gpg]
     format = ssh
 [commit]
-    gpgsign = true
+	  gpgsign = true
 [core]
     excludesfile = ~/.config/git/ignore
 [pull]
