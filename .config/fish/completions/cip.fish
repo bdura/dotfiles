@@ -1,5 +1,6 @@
 function __cip_plans
-    set -l dir (__agent_plans_dir); or return
+    set -l dir (__agent_workspace_dir)/plans; or return
+    test -d $dir; or return
     for index in $dir/*/index.md
         set -l plan (path dirname $index)
         set -l total (count $plan/tasks/*.md)
