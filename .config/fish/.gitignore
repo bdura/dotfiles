@@ -2,5 +2,5 @@ fish_variables
 completions/*
 !completions/wt.fish
 !completions/cip.fish
-!completions/cdi.fish
+!completions/cgi.fish
 !completions/cfi.fish
